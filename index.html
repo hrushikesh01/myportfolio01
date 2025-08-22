@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name: projects, skills, experience, and contact." />
+</head>
+<body>
+  <header>
+    <h1>👋 T.hrushikesh</h1>
+    <p>Student • Developer • Designer</p>
+    <nav aria-label="Primary">
+      <a href="#about">About</a> |
+      <a href="#projects">Projects</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#experience">Experience</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr />
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <figure>
+        <img src="profile.jpg" alt="Portrait of Your Name" width="160" height="160" />
+        <figcaption>Hi! I enjoy building useful, simple, and fast web tools.</figcaption>
+      </figure>
+      <p>
+        I’m a B.Tech 2nd-year student passionate about front-end, problem solving, and
+        human-centered design. I love turning ideas into working prototypes and clean, readable code.
+      </p>
+      <p>
+        <a href="resume.pdf" download>⬇️ Download résumé (PDF)</a>
+      </p>
+      <hr />
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article>
+        <h3>Tech Trust — Laptop Sharing Platform</h3>
+        <p>
+          A student-focused site to book laptops against a refundable deposit with verification and
+          a smooth booking flow.
+        </p>
+        <ul>
+          <li>Homepage with featured devices and sliding features (concept)</li>
+          <li>Login gate before viewing detailed listings</li>
+          <li>Booking confirmation and thank-you page flow</li>
+        </ul>
+        <p>
+          🔗 <a href="#" rel="noopener">Live Demo</a> |
+          📦 <a href="#" rel="noopener">Source Code</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Minimal Calculator</h3>
+        <p>Basic arithmetic calculator focusing on keyboard usability and accuracy.</p>
+        <ul>
+          <li>Keyboard shortcuts</li>
+          <li>Clear and backspace controls</li>
+          <li>Accessible labels</li>
+        </ul>
+        <p>
+          🔗 <a href="#" rel="noopener">Live Demo</a> |
+          📦 <a href="#" rel="noopener">Source Code</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Portfolio v1</h3>
+        <p>My first iteration of a personal site with sections for projects and contact.</p>
+        <p>
+          🔗 <a href="#" rel="noopener">Live Demo</a> |
+          📦 <a href="#" rel="noopener">Source Code</a>
+        </p>
+      </article>
+
+      <details>
+        <summary>Show more projects</summary>
+        <ul>
+          <li>Event Landing Page — National Technical Symposium</li>
+          <li>Real Estate Agency Static Site</li>
+          <li>Travel Vlog Micro-site</li>
+        </ul>
+      </details>
+
+      <hr />
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+
+      <h3>Languages & Tools</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Git & GitHub</li>
+      </ul>
+
+      <h3>Comfort Level</h3>
+      <p>HTML: <progress value="90" max="100">90%</progress></p>
+      <p>CSS: <progress value="75" max="100">75%</progress></p>
+      <p>JavaScript: <progress value="70" max="100">70%</progress></p>
+      <p>Java: <progress value="65" max="100">65%</progress></p>
+
+      <h3>Experience Meter</h3>
+      <p>Frontend ↔ Backend:
+        <meter min="0" max="100" low="30" high="80" optimum="70" value="60">60</meter>
+      </p>
+
+      <hr />
+    </section>
+
+    <section id="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+
+      <article>
+        <h3>Student Projects & Hackathons (2024–2025)</h3>
+        <ul>
+          <li>Built and deployed multiple static sites on GitHub Pages</li>
+          <li>Collaborated with peers on UI/UX decisions and accessibility</li>
+          <li>Presented project demos and wrote documentation</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>NSS Volunteer</h3>
+        <ul>
+          <li>Organized campus drives and community events</li>
+          <li>Managed communication and logistics</li>
+        </ul>
+      </article>
+
+      <hr />
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>
+        📩 Email: <a href="mailto:you@example.com">you@example.com</a><br />
+        📞 Phone: <a href="tel:+910000000000">+91 00000 00000</a><br />
+        🔗 GitHub: <a href="https://github.com/yourusername" rel="noopener">github.com/yourusername</a><br />
+        🔗 LinkedIn: <a href="https://www.linkedin.com/in/yourusername" rel="noopener">linkedin.com/in/yourusername</a>
+      </p>
+
+      <form action="#" method="get">
+        <fieldset>
+          <legend>Quick Message</legend>
+          <label for="name">Name</label><br />
+          <input id="name" name="name" type="text" required /><br /><br />
+
+          <label for="email">Email</label><br />
+          <input id="email" name="email" type="email" required /><br /><br />
+
+          <label for="msg">Message</label><br />
+          <textarea id="msg" name="message" rows="5" cols="30" required></textarea><br /><br />
+
+          <button type="submit">Send</button>
+        </fieldset>
+      </form>
+
+      <hr />
+    </section>
+  </main>
+
+  <footer>
+    <p>© <time datetime="2025">2025</time> Your Name — All rights reserved.</p>
+  </footer>
+</body>
+</html>
